@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Visuel Express — 10 visuels Canva en 48h</title>
+  <meta name="description" content="Visuel Express : 10 visuels Canva prêts à poster en 48h. Design cohérent, fichiers modifiables, livraison rapide." />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#121821;
+      --card2:#0f151d;
+      --txt:#f5f7fb;
+      --mut:#b8c0cc;
+      --line:rgba(255,255,255,.10);
+      --acc:#7c5cff;
+      --acc2:#00d4ff;
+      --shadow: 0 18px 60px rgba(0,0,0,.55);
+      --radius: 18px;
+      --max: 1140px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(900px 700px at 12% 10%, rgba(124,92,255,.22), transparent 60%),
+                  radial-gradient(900px 700px at 92% 20%, rgba(0,212,255,.16), transparent 60%),
+                  var(--bg);
+      color:var(--txt);
+      -webkit-font-smoothing:antialiased;
+      text-rendering:optimizeLegibility;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:20px 18px 80px}
+    .nav{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter:saturate(180%) blur(14px);
+      background:linear-gradient(to bottom, rgba(11,15,20,.86), rgba(11,15,20,.55));
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{max-width:var(--max);margin:0 auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:36px;height:36px;border-radius:999px;
+      background: conic-gradient(from 220deg, var(--acc), var(--acc2), #ff4fd8, var(--acc));
+      box-shadow: 0 8px 28px rgba(124,92,255,.25);
+      position:relative;
+    }
+    .logo:after{
+      content:"V";
+      position:absolute;inset:0;
+      display:grid;place-items:center;
+      font-weight:800;letter-spacing:.02em;
+      color:#0b0f14;
+      text-shadow:none;
+    }
+    .brand .name{display:flex;flex-direction:column;line-height:1.05}
+    .brand .name b{font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+    .brand .name span{font-size:12px;color:var(--mut)}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .nav-links a{font-size:13px;color:var(--mut)}
+    .nav-links a:hover{color:var(--txt)}
+    .actions{display:flex;gap:10px;align-items:center}
+    .btn{
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      color:var(--txt);
+      padding:10px 12px;
+      border-radius:999px;
+      font-size:13px;
+      display:inline-flex;align-items:center;gap:8px;
+      cursor:pointer;
+      transition:.2s transform, .2s background, .2s border-color;
+      user-select:none;
+      white-space:nowrap;
+    }
+    .btn:hover{transform:translateY(-1px);border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+    .btn.primary{
+      border-color:transparent;
+      background: linear-gradient(135deg, rgba(124,92,255,.95), rgba(0,212,255,.85));
+      color:#0b0f14;
+      font-weight:700;
+    }
+    .btn.primary:hover{filter:saturate(1.05);transform:translateY(-1px)}
+    .hero{padding:34px 0 18px}
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 940px){
+      .hero-grid{grid-template-columns:1fr}
+      .nav-links{display:none}
+    }
+    .hero-card{
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(18,24,33,.75), rgba(15,21,29,.55));
+      border-radius: calc(var(--radius) + 6px);
+      overflow:hidden;
+      box-shadow: var(--shadow);
+      position:relative;
+      min-height: 420px;
+    }
+    .hero-media{
+      position:absolute;inset:0;
+      background:
+        linear-gradient(90deg, rgba(11,15,20,.85), rgba(11,15,20,.35) 55%, rgba(11,15,20,.65)),
+        url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=2400&q=80");
+      background-size:cover;
+      background-position:center;
+      filter:saturate(1.05) contrast(1.05);
+      transform:scale(1.03);
+    }
+    .hero-content{
+      position:relative;
+      padding:28px 26px;
+      display:flex;flex-direction:column;gap:12px;
+      height:100%;
+      justify-content:flex-end;
+    }
+    .kicker{
+      display:inline-flex;gap:10px;align-items:center;
+      font-size:12px;color:var(--mut);
+      text-transform:uppercase;letter-spacing:.14em;
+    }
+    .pill{
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.04);
+      padding:6px 10px;border-radius:999px;
+      font-size:12px;color:var(--txt);
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    h1{margin:0;font-size:44px;letter-spacing:-.02em;line-height:1.05}
+    @media (max-width: 520px){h1{font-size:34px}}
+    .sub{margin:0;color:var(--mut);font-size:15px;line-height:1.55;max-width:62ch}
+    .hero-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+    .side{
+      display:flex;flex-direction:column;gap:12px;
+    }
+    .panel{
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(18,24,33,.72), rgba(15,21,29,.55));
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .stats{padding:16px}
+    .stats h2{margin:0 0 10px;font-size:14px;letter-spacing:.10em;text-transform:uppercase;color:var(--mut)}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    @media (max-width: 420px){.grid3{grid-template-columns:1fr}}
+    .stat{
+      padding:12px 12px 10px;
+      border:1px solid var(--line);
+      border-radius:16px;
+      background:rgba(255,255,255,.03);
+      min-height:84px;
+    }
+    .stat b{display:block;font-size:22px}
+    .stat span{display:block;font-size:12px;color:var(--mut);margin-top:4px;line-height:1.25}
+    .note{padding:14px 16px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px;line-height:1.5}
+    section{margin-top:28px}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:12px}
+    .section-head h3{margin:0;font-size:18px;letter-spacing:.06em;text-transform:uppercase}
+    .section-head p{margin:0;color:var(--mut);font-size:13px;max-width:70ch}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media (max-width: 940px){.cards{grid-template-columns:1fr}}
+    .card{
+      border:1px solid var(--line);
+      background: linear-gradient(180deg, rgba(18,24,33,.66), rgba(15,21,29,.52));
+      border-radius: var(--radius);
+      padding:16px;
+      box-shadow: 0 12px 46px rgba(0,0,0,.40);
+    }
+    .card h4{margin:0 0 6px;font-size:15px}
+    .card p{margin:0;color:var(--mut);font-size:13px;line-height:1.55}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    @media (max-width: 940px){.steps{grid-template-columns:1fr}}
+    .step{padding:16px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(255,255,255,.03)}
+    .step .n{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;
+      background:linear-gradient(135deg, rgba(124,92,255,.95), rgba(0,212,255,.8)); color:#0b0f14;font-weight:800}
+    .step h4{margin:10px 0 6px}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media (max-width: 940px){.pricing{grid-template-columns:1fr}}
+    .price{
+      padding:18px;border:1px solid var(--line);border-radius:var(--radius);
+      background: linear-gradient(180deg, rgba(18,24,33,.70), rgba(15,21,29,.55));
+      box-shadow: var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .price.featured{
+      border-color:rgba(124,92,255,.55);
+      box-shadow: 0 18px 70px rgba(124,92,255,.16);
+    }
+    .tag{
+      position:absolute;top:14px;right:14px;
+      font-size:12px;color:#0b0f14;font-weight:800;
+      padding:7px 10px;border-radius:999px;
+      background:linear-gradient(135deg, rgba(124,92,255,.95), rgba(0,212,255,.85));
+    }
+    .price h4{margin:0 0 6px}
+    .price .eur{font-size:34px;font-weight:900;letter-spacing:-.02em}
+    .price .small{color:var(--mut);font-size:12.5px;margin-top:4px}
+    ul{margin:12px 0 0;padding:0 0 0 18px;color:var(--mut);font-size:13px;line-height:1.6}
+    .gallery{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:12px
+    }
+    @media (max-width: 940px){.gallery{grid-template-columns:1fr}}
+    .mock{
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      background:rgba(255,255,255,.03);
+      overflow:hidden;
+    }
+    .mock .ph{
+      aspect-ratio: 4/5;
+      background:
+        radial-gradient(400px 260px at 20% 10%, rgba(124,92,255,.38), transparent 55%),
+        radial-gradient(350px 240px at 90% 20%, rgba(0,212,255,.26), transparent 55%),
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      display:flex;flex-direction:column;justify-content:flex-end;gap:10px;
+      padding:16px;
+    }
+    .mock .ph b{font-size:18px}
+    .mock .ph span{color:var(--mut);font-size:13px;line-height:1.45}
+    .mock .foot{padding:12px 14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:12px}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width: 940px){.faq{grid-template-columns:1fr}}
+    details{
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      background:rgba(255,255,255,.03);
+      padding:14px 14px;
+    }
+    summary{cursor:pointer;font-weight:700}
+    details p{color:var(--mut);font-size:13px;line-height:1.6;margin:10px 0 0}
+    footer{
+      margin-top:34px;
+      border-top:1px solid var(--line);
+      padding-top:18px;
+      color:var(--mut);
+      display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+      font-size:12.5px;
+    }
+    .toast{
+      position:fixed;left:50%;bottom:18px;transform:translateX(-50%);
+      background:rgba(18,24,33,.92);
+      border:1px solid var(--line);
+      padding:10px 12px;border-radius:999px;
+      color:var(--txt);font-size:13px;
+      display:none;gap:8px;align-items:center;
+      box-shadow: var(--shadow);
+      z-index:80;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Visuel Express">
+        <div class="logo" aria-hidden="true"></div>
+        <div class="name">
+          <b>Visuel Express</b>
+          <span>Design Canva • 48h</span>
+        </div>
+      </a>
+
+      <div class="nav-links" aria-label="Navigation">
+        <a href="#highlights">Points forts</a>
+        <a href="#process">Process</a>
+        <a href="#packs">Packs</a>
+        <a href="#modeles">Modèles</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="#modeles">Voir les modèles</a>
+        <a class="btn primary" href="#commander">Commander</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap" id="top">
+    <div class="hero">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="hero-media" role="img" aria-label="Hero visuel Visuel Express"></div>
+          <div class="hero-content">
+            <div class="kicker">
+              <span class="pill">Canva</span>
+              <span class="pill">48h</span>
+              <span class="pill">Prêts à poster</span>
+            </div>
+            <h1>10 visuels pro, prêts à publier.</h1>
+            <p class="sub">
+              Tu veux publier régulièrement sans y passer tes soirées ?
+              Je crée pour toi des visuels Canva cohérents, propres et efficaces — livrés en 48h.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#commander">Commander le pack 10 visuels</a>
+              <a class="btn" href="#packs">Voir les packs</a>
+              <button class="btn" id="copyMsgBtn" type="button">Copier le message DM</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side">
+          <div class="panel stats" aria-label="Chiffres clés">
+            <h2>Chiffres clés</h2>
+            <div class="grid3">
+              <div class="stat">
+                <b>48h</b>
+                <span>Livraison express</span>
+              </div>
+              <div class="stat">
+                <b>10</b>
+                <span>Visuels prêts à poster</span>
+              </div>
+              <div class="stat">
+                <b>120€</b>
+                <span>Pack de départ</span>
+              </div>
+            </div>
+            <div class="note">
+              Paiement : 50% avant de commencer. Fichiers Canva modifiables inclus.
+            </div>
+          </div>
+
+          <div class="panel stats" aria-label="CTA rapide" id="commander">
+            <h2>Commander</h2>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <!-- Remplace les liens ci-dessous -->
+              <a class="btn primary" href="https://wa.me/0000000000?text=Salut%20!%20Je%20veux%20le%20pack%2010%20visuels%20en%2048h." target="_blank" rel="noreferrer">WhatsApp</a>
+              <a class="btn" href="https://instagram.com/toncompte" target="_blank" rel="noreferrer">DM Instagram</a>
+              <a class="btn" href="mailto:tonmail@exemple.com?subject=Pack%2010%20visuels%20en%2048h" target="_blank" rel="noreferrer">Email</a>
+            </div>
+            <div class="note">
+              Message conseillé : “Je veux le pack 10 visuels en 48h. Voici mon activité + mes couleurs.”
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <section id="highlights">
+      <div class="section-head">
+        <div>
+          <h3>Points forts</h3>
+          <p>Comme une page premium : clair, direct, orienté résultats. Tu sais ce que tu achètes, et quand tu le reçois.</p>
+        </div>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h4>Design cohérent</h4>
+          <p>Une identité visuelle simple et propre : typographies, couleurs, marges, lisibilité.</p>
+        </div>
+        <div class="card">
+          <h4>Prêts à poster</h4>
+          <p>Formats optimisés Instagram / LinkedIn, visuels exportables immédiatement.</p>
+        </div>
+        <div class="card">
+          <h4>Canva modifiable</h4>
+          <p>Tu récupères les fichiers Canva : tu peux réutiliser, adapter, dupliquer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="section-head">
+        <div>
+          <h3>Process</h3>
+          <p>Simple, rapide, carré. Tu valides le style, je déroule la production.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">01</div>
+          <h4>Brief (5 min)</h4>
+          <p>Ton activité, ton offre, ton audience, exemples de style.</p>
+        </div>
+        <div class="step">
+          <div class="n">02</div>
+          <h4>Direction visuelle</h4>
+          <p>1 visuel test pour valider le look & feel.</p>
+        </div>
+        <div class="step">
+          <div class="n">03</div>
+          <h4>Production</h4>
+          <p>Je crée la série complète (posts / carrousels).</p>
+        </div>
+        <div class="step">
+          <div class="n">04</div>
+          <h4>Livraison</h4>
+          <p>Google Drive + lien Canva + exports prêts à poster.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="packs">
+      <div class="section-head">
+        <div>
+          <h3>Packs</h3>
+          <p>Commence petit, puis passe en mensuel. (Tu peux modifier les prix facilement.)</p>
+        </div>
+      </div>
+
+      <div class="pricing">
+        <div class="price">
+          <h4>Starter</h4>
+          <div class="eur">120€</div>
+          <div class="small">10 visuels • 48h</div>
+          <ul>
+            <li>Instagram ou LinkedIn</li>
+            <li>Fichiers Canva modifiables</li>
+            <li>1 aller-retour de retouches</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="#commander">Commander</a>
+          </div>
+        </div>
+
+        <div class="price featured">
+          <div class="tag">Le + vendu</div>
+          <h4>Mensuel</h4>
+          <div class="eur">220€</div>
+          <div class="small">20 visuels • 7 jours</div>
+          <ul>
+            <li>Mix posts + carrousels</li>
+            <li>Style stable sur le mois</li>
+            <li>2 aller-retours de retouches</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="#commander">Réserver</a>
+          </div>
+        </div>
+
+        <div class="price">
+          <h4>Lancement</h4>
+          <div class="eur">300€</div>
+          <div class="small">30 visuels • 10 jours</div>
+          <ul>
+            <li>Pack “promo / offre / preuve”</li>
+            <li>Templates réutilisables</li>
+            <li>Exports + Canva</li>
+          </ul>
+          <div style="margin-top:14px">
+            <a class="btn primary" href="#commander">Commander</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="modeles">
+      <div class="section-head">
+        <div>
+          <h3>Modèles</h3>
+          <p>3 exemples de templates (tu peux remplacer le texte par ton contenu et dupliquer).</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="mock">
+          <div class="ph">
+            <b>Check-list</b>
+            <span>“7 erreurs de design qui font fuir tes clients”</span>
+            <span style="color:var(--mut);font-size:12px">Format : carousel LinkedIn / IG</span>
+          </div>
+          <div class="foot">
+            <span>Template 01</span>
+            <span>Swipe →</span>
+          </div>
+        </div>
+
+        <div class="mock">
+          <div class="ph">
+            <b>Avant / Après</b>
+            <span>Montre l’amélioration : ancien visuel vs nouveau visuel</span>
+            <span style="color:var(--mut);font-size:12px">Format : post</span>
+          </div>
+          <div class="foot">
+            <span>Template 02</span>
+            <span>Impact</span>
+          </div>
+        </div>
+
+        <div class="mock">
+          <div class="ph">
+            <b>Offre</b>
+            <span>“10 visuels Canva en 48h — 120€” + CTA DM</span>
+            <span style="color:var(--mut);font-size:12px">Format : post</span>
+          </div>
+          <div class="foot">
+            <span>Template 03</span>
+            <span>CTA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-head">
+        <div>
+          <h3>FAQ</h3>
+          <p>Les questions qui font vendre (et rassurent).</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>J’ai déjà une charte / des couleurs, tu t’adaptes ?</summary>
+          <p>Oui. Tu m’envoies ton logo, tes couleurs, tes exemples. Je garde un style cohérent.</p>
+        </details>
+
+        <details>
+          <summary>Tu fais Instagram ET LinkedIn ?</summary>
+          <p>Oui. On choisit un format par pack, ou on mixe sur le mensuel.</p>
+        </details>
+
+        <details>
+          <summary>Comment je te donne le contenu ?</summary>
+          <p>Tu peux envoyer un Google Doc, des notes, ou juste des bullets. Je mets en forme.</p>
+        </details>
+
+        <details>
+          <summary>Et si je veux des retouches ?</summary>
+          <p>1 à 2 allers-retours selon le pack. L’objectif : rapide et propre.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Visuel Express — Design Canva.</div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <!-- Remplace -->
+        <a href="https://instagram.com/toncompte" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/tonprofil" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:tonmail@exemple.com">Email</a>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Copié ✅</div>
+
+  <script>
+    // Année
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Copier un DM prêt
+    const msg = `Salut ! Je veux le pack 10 visuels Canva en 48h.
+Mon activité : …
+Mon audience : …
+Mes couleurs / style : …
+Exemples que j’aime : (liens)`;
+    const btn = document.getElementById("copyMsgBtn");
+    const toast = document.getElementById("toast");
+    btn.addEventListener("click", async () => {
+      try{
+        await navigator.clipboard.writeText(msg);
+        toast.style.display = "inline-flex";
+        setTimeout(() => toast.style.display = "none", 1500);
+      }catch(e){
+        alert("Impossible de copier automatiquement. Voici le message :\n\n" + msg);
+      }
+    });
+  </script>
+</body>
+</html>
